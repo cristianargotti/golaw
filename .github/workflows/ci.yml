@@ -95,7 +95,7 @@ jobs:
           cache: true
       - name: Use the toolchain named in go.mod
         run: echo "GOTOOLCHAIN=auto" >> "$GITHUB_ENV"
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22.19.0'
           package-manager-cache: false
@@ -153,7 +153,7 @@ jobs:
           cache: true
       - name: Use the toolchain named in go.mod
         run: echo "GOTOOLCHAIN=auto" >> "$GITHUB_ENV"
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22.19.0'
           package-manager-cache: false
@@ -198,7 +198,7 @@ jobs:
           cache: true
       - name: Use the toolchain named in go.mod
         run: echo "GOTOOLCHAIN=auto" >> "$GITHUB_ENV"
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22.19.0'
           package-manager-cache: false
@@ -266,7 +266,7 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           persist-credentials: false
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22.19.0'
           package-manager-cache: false
